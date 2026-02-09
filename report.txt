@@ -1,0 +1,28 @@
+Overview
+This project focuses on implementing a distance-based classification algorithm from scratch as part of the OpenCode Club induction task. The K-Nearest Neighbors (KNN) algorithm was implemented using Python and NumPy without relying on any machine learning libraries.
+
+Dataset
+The Fashion-MNIST dataset was used for this project. Each sample is a 28×28 grayscale image representing a clothing category. The images were flattened into 784-dimensional vectors and normalized to improve distance computation.
+
+Dataset split:
+Training samples: 5000
+Test samples: 1000
+
+Implementation Details
+KNN predicts the class of a test sample by computing its distance from all training samples and selecting the k nearest neighbors. The final prediction is obtained using majority voting among these neighbors.
+
+The following distance metrics were implemented:
+1)Euclidean distance
+2)Manhattan distance
+3)5Cosine distance
+
+The model was tested with k values of 3, 5, and 7.
+
+Results
+Among the tested configurations, Manhattan distance with k = 5 produced the best performance. This configuration was therefore used for further analysis.
+
+Misclassification Analysis
+A brief analysis of misclassified samples showed that most errors occurred between visually similar clothing categories, such as T-shirt/top and Shirt, or Coat and Pullover. This indicates that pixel-level similarity alone is sometimes insufficient to clearly distinguish between such classes.
+
+Conclusion
+This project provided hands-on experience with distance-based classification and highlighted the effect of different distance metrics and k values. Implementing KNN from scratch helped in building a strong understanding of the algorithm and its practical limitations on image data.
